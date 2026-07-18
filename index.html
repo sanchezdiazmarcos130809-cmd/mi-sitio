@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arseya, Prestador de Servicios S.C.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <img src="./img/WhatsApp Image 2025-12-08 at 10.19.21 PM.jpeg" alt="Logo" width="200">
+        <h1>Arseya, Prestador de Servicios S.C.</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="redes">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+    </div>
+</header>
+
+<!-- SLIDER -->
+<section id="inicio">
+    <h2>Bienvenidos</h2>
+
+    <div class="slider">
+        <img id="imagenSlider" src="./img/WhatsApp Image 2026-06-13 at 2.49.53 PM.jpeg" width="500">
+    </div>
+</section>
+
+<!-- TABLA -->
+<section id="servicios">
+    <h2>Servicios</h2>
+
+    <table border="1">
+        <tr>
+            <th>Servicio</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td>Administración</td>
+            <td>Control y organización de documentos.</td>
+        </tr>
+        <tr>
+            <td>Inventarios</td>
+            <td>Registro y control de materiales.</td>
+        </tr>
+        <tr>
+            <td>Atención al cliente</td>
+            <td>Apoyo y seguimiento a residentes.</td>
+        </tr>
+    </table>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+    <h2>Galería</h2>
+
+    <div class="imagenes">
+        <img src="./img/WhatsApp Image 2026-06-13 at 2.32.56 PM (1).jpeg" width="250">
+        <img src="./img/WhatsApp Image 2026-06-13 at 2.32.56 PM.jpeg" width="250">
+        <img src="./img/WhatsApp Image 2026-06-13 at 2.36.44 PM.jpeg" width="250">
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section>
+    <h2>Video Institucional</h2>
+
+    <video width="500" controls>
+        <source src="" type="video/mp4">
+    </video>
+</section>
+
+<!-- FORMULARIO -->
+<section id="contacto">
+    <h2>Contáctanos</h2>
+
+    <form action="guardar.php" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required><br><br>
+
+        <input type="email" name="correo" placeholder="Correo" required><br><br>
+
+        <input type="text" name="telefono" placeholder="Teléfono" required><br><br>
+
+        <textarea name="mensaje" placeholder="Mensaje"></textarea><br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Información de contacto</h3>
+
+    <p>📍 Dirección: México</p>
+    <p>📞 Teléfono: 555-555-5555</p>
+    <p>✉ Correo: contacto@arseya.com</p>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18..."
+        width="400"
+        height="250"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</footer>
+
+<script>
+let imagenes = [
+    "img/WhatsApp Image 2026-06-13 at 3.00.39 PM.jpeg",
+    "img/WhatsApp Image 2026-06-13 at 3.05.09 PM (1).jpeg",
+    "img/WhatsApp Image 2026-06-13 at 3.05.09 PM.jpeg"
+];
+
+let indice = 0;
+
+setInterval(() => {
+    indice++;
+    if(indice >= imagenes.length){
+        indice = 0;
+    }
+    document.getElementById("imagenSlider").src = imagenes[indice];
+}, 3000);
+</script>
+
+</body>
+</html>
